@@ -19,6 +19,7 @@ const previewSupportedMimes = [
 	'image/tiff',
 	'image/x-xbitmap',
 	'image/emf',
+	'image/x-adobe-dng',
 ]
 
 /**
