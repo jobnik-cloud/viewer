@@ -19,6 +19,7 @@ const previewSupportedMimes = [
 	'image/tiff',
 	'image/x-xbitmap',
 	'image/emf',
+	'image/x-dcraw', // RAW image formats (DNG, CR2, NEF, etc.)
 ]
 
 /**
